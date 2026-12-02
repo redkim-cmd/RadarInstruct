@@ -1,0 +1,170 @@
+{
+  "version": "v1.2-build.1",
+  "root": "data/iq1m/raw",
+  "output": "work/rqa",
+  "seed": null,
+  "classes": [
+    "ceiling",
+    "flat",
+    "nature",
+    "object",
+    "person",
+    "sky",
+    "structure",
+    "vehicle"
+  ],
+  "class_names": [
+    "顶面",
+    "地面",
+    "植被",
+    "其他物体",
+    "行人",
+    "天空",
+    "建筑结构",
+    "车辆"
+  ],
+  "seg_token": "[SEG]",
+  "max_camera_gap_s": 0.02,
+  "max_lidar_gap_s": 0.05,
+  "max_dynamic_lidar_gap_s": 0.025,
+  "direction_buffer": 0.025,
+  "relation_buffer": 0.04,
+  "between_max_distance": 0.08,
+  "relational_quality": {
+    "reference_predicates_required": true,
+    "both_clauses_required": true
+  },
+  "min_class_pixels": 25,
+  "min_instance_pixels": 12,
+  "dominant_share": 0.5,
+  "dominant_margin": 0.15,
+  "detection_confidence": 0.35,
+  "sam_score_min": 0.8,
+  "semantic_agreement_min": 0.55,
+  "distance_intervals": [
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      15,
+      20
+    ]
+  ],
+  "distance_thresholds": [
+    3,
+    5,
+    10,
+    15,
+    20
+  ],
+  "max_per_frame": null,
+  "quota": {
+    "train": {
+      "existence": null,
+      "direction_qa": null,
+      "distance_qa": null,
+      "semantic_single": null,
+      "semantic_multi": null,
+      "direction_referring": null,
+      "distance_referring": null,
+      "distance_reasoning": null,
+      "spatial_reasoning": null,
+      "multi_target_reasoning": null
+    },
+    "val": {
+      "existence": null,
+      "direction_qa": null,
+      "distance_qa": null,
+      "semantic_single": null,
+      "semantic_multi": null,
+      "direction_referring": null,
+      "distance_referring": null,
+      "distance_reasoning": null,
+      "spatial_reasoning": null,
+      "multi_target_reasoning": null
+    },
+    "benchmark": {
+      "existence": null,
+      "direction_qa": null,
+      "distance_qa": null,
+      "semantic_single": null,
+      "semantic_multi": null,
+      "direction_referring": null,
+      "distance_referring": null,
+      "distance_reasoning": null,
+      "spatial_reasoning": null,
+      "multi_target_reasoning": null
+    }
+  },
+  "release_policy": {
+    "human_review_required_splits": [
+      "val",
+      "benchmark"
+    ],
+    "calibrated_numeric_labels_required": true,
+    "cross_location_overlap_review_required": true
+  },
+  "source_output": "work/distance",
+  "index_path": "work/rqa/index.sqlite3",
+  "source_index_path": "work/distance/index.sqlite3",
+  "port": 8768,
+  "host": "127.0.0.1",
+  "allowed_templates": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "S01",
+    "S02",
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08"
+  ],
+  "candidate_distance_margin_m": 0.3,
+  "candidate_distance_margin_note": "Engineering boundary exclusion margin for provisional candidates; not a measured uncertainty or confidence interval.",
+  "max_relation_instances": null,
+  "source_point_min_exclusive": 20,
+  "generation_status": "draft_for_judge_and_human_review",
+  "judge_model": "models/qwen-vl",
+  "quality_policy": {
+    "qwen_accept_does_not_certify_sensor_timing": true,
+    "distance_at_radar_time_required_for_numeric_release": true,
+    "human_review_required_splits": [
+      "val",
+      "benchmark"
+    ],
+    "no_speed_tasks": true,
+    "distance_time_check_blocks_auto_review": false
+  },
+  "automatic_review_policy_version": "distance_time_advisory_v1",
+  "max_candidates_per_template": null,
+  "existence_positive_fraction": null,
+  "export_stratification": {
+    "distance_edges_m": null,
+    "target_count_overflow": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "root": "data/iq1m/raw",
+  "source_rqa": "work/rqa",
+  "annotation_root": "work/grt-instances",
+  "min_instance_pixels": 12,
+  "annotation": {
+    "models_root": "models",
+    "device": "cuda:0",
+    "batch_size": 8,
+    "prefetch_batches": 2,
+    "postprocess_workers": 2,
+    "detection_confidence": 0.35,
+    "sam_score_min": 0.8,
+    "semantic_agreement_min": 0.55,
+    "radar_centre_in_os_sensor_m": [0.06, 0, -0.132],
+    "maximum_range_iqr_m": 0.5,
+    "maximum_range_iqr_fraction": 0.1
+  }
+}

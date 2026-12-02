@@ -1,0 +1,32 @@
+{
+  "seed": null,
+  "sample_hz": null,
+  "max_camera_gap_s": 0.02,
+  "max_lidar_gap_s": 0.05,
+  "quarantine": [],
+  "splits": {
+    "train": {
+      "indoor": [],
+      "outdoor": [],
+      "bike": []
+    },
+    "val": {
+      "indoor": [],
+      "outdoor": [],
+      "bike": []
+    },
+    "benchmark": {
+      "indoor": [],
+      "outdoor": [],
+      "bike": []
+    }
+  },
+  "root": "data/iq1m/raw",
+  "output": "work/inventory",
+  "pilot_frames_by_scene": {
+    "indoor": null,
+    "outdoor": null,
+    "bike": null
+  },
+  "semantic_checks_per_sequence": null
+}

@@ -1,0 +1,13 @@
+{
+  "version": "grt-instruction-v4",
+  "revision": "distance-qa-options-v2",
+  "source_dataset": "data/grt-v4",
+  "output": "outputs/grt-v4-qa2",
+  "seed": null,
+  "minimum_choice_gap_m": 1.0,
+  "active_splits": [
+    "train",
+    "test",
+    "benchmark"
+  ]
+}

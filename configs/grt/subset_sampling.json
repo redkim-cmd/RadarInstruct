@@ -1,0 +1,11 @@
+{
+  "existence_positive_fraction": null,
+  "distance_bin_edges_m": null,
+  "distance_stratum_weights": {
+    "class": null,
+    "scene": null,
+    "place": null,
+    "sequence": null,
+    "range": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": "grt-instruction-v1",
+  "seed": null,
+  "root": "data/iq1m/raw",
+  "pool": "data/grt-pool",
+  "output": "work/grt-instructions",
+  "source_rqa": "work/rqa",
+  "source_rqa_index": "work/rqa/index.sqlite3",
+  "source_distance_index": "work/distance/index.sqlite3",
+  "grt_reviews": "data/grt-pool/reviews.sqlite",
+  "split_mapping": {
+    "train": "train",
+    "val": "dev",
+    "benchmark": "benchmark"
+  },
+  "supplement_classes": [
+    4,
+    7
+  ],
+  "minimum_frame_gap_s": null,
+  "known_bad_frame_buffer_s": null,
+  "min_class_pixels": 25,
+  "min_instance_pixels": 12,
+  "dominant_share": 0.5,
+  "dominant_margin": 0.15,
+  "direction_buffer": 0.025,
+  "relation_buffer": 0.04,
+  "between_max_distance": 0.08,
+  "distance_boundary_margin_m": 0.3,
+  "distance_min_separation_m": 0.6,
+  "max_distance_sync_ms": 25,
+  "per_task_limit": {
+    "train": null,
+    "test": null,
+    "benchmark": null,
+    "dev": null
+  },
+  "workers": 4,
+  "distance_label_policy": "near_sync_lidar_visible_surface_range_proxy; radar-time validity is not certified",
+  "benchmark_scope": "quality-conditioned geographic holdout; previously studied IQ-1M locations, not an untouched full-distribution benchmark",
+  "tasks": [
+    "existence",
+    "direction_qa",
+    "distance_qa",
+    "semantic_single",
+    "semantic_multi",
+    "direction_referring",
+    "distance_referring",
+    "distance_reasoning",
+    "multi_condition_referring",
+    "spatial_reasoning",
+    "multi_target_reasoning"
+  ],
+  "evaluation_test_places": null,
+  "max_semantic_combinations": null,
+  "max_relation_instances": null,
+  "max_instructions_per_frame": null
+}

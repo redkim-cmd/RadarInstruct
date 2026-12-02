@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radarinstruct-annotations"
+version = "0.1.0"
+description = "Annotation tools for RadarInstruct question answering and segmentation on IQ-1M."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.11,<2",
+    "Pillow>=10,<13",
+    "opencv-python-headless>=4.10,<5",
+    "pyarrow>=18,<24",
+    "h5py>=3.10,<4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+instances = ["torch>=2.6,<3", "ultralytics>=8,<9"]
+judge = ["torch>=2.6,<3", "transformers>=4.57,<6", "accelerate>=1,<2", "matplotlib>=3.8,<4"]
+
+[project.urls]
+Repository = "https://github.com/redkim-cmd/RadarInstruct"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["radarinstruct*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"radarinstruct.data_construction.rqa" = ["distance_review_web/*", "rqa_review_web_v2/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
